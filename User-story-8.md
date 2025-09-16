@@ -10,3 +10,6 @@ Cung cấp dữ liệu cho Controller, để Controller xử lý và gửi đế
 Quản lý dữ liệu: Lấy dữ liệu từ database hoặc API.
 Xử lý nghiệp vụ: Ví dụ:tính tiền, kiểm tra điều kiện, phân loại dữ liệu.
 
+ 2 Code
+
+3 Tổng kết
