@@ -13,5 +13,5 @@ Quản lý dữ liệu: Lấy dữ liệu từ database hoặc API.
 Xử lý nghiệp vụ: Ví dụ:tính tiền, kiểm tra điều kiện, phân loại dữ liệu.
 
 2 Code
-
+[text](url)
 3 Tổng kết
