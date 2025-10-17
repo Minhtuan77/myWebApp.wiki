@@ -18,6 +18,8 @@ Code +demo :
 
 
 
+
+
 **User story 5: Controller**
 -Controller là lớp (class) dùng để xử lý yêu cầu (request) từ người dùng.
 
@@ -32,13 +34,13 @@ Ví dụ roomcontroller:
 
 <?php
 
-namespace App\Http\Controllers;
+ namespace App\Http\Controllers;
 
-use Illuminate\Http\Request;
-use App\Models\Room;
+ use Illuminate\Http\Request;
+ use App\Models\Room;
 
-class RoomController extends Controller
-{
+ class RoomController extends Controller
+ {
     public function index(Request $request)
     {
         
