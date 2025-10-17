@@ -20,7 +20,7 @@ Code +demo :
 
 
 
-**User story 5: Controller**
+**User story 6: Controller**
 -Controller là lớp (class) dùng để xử lý yêu cầu (request) từ người dùng.
 
 -Trong Laravel: Controller thường đặt trong thư mục app/Http/Controllers
@@ -30,9 +30,7 @@ Code + demo :
 
 Ví dụ roomcontroller: 
 
-<pre> ```
-
-<?php
+<pre> ```php<?php
 
  namespace App\Http\Controllers;
 
@@ -88,9 +86,11 @@ Ví dụ roomcontroller:
         return view('rooms.edit', compact('room'));
     }
 
-
+}
  ``` </pre>
 
+
+<img width="473" height="397" alt="anh5" src="https://github.com/user-attachments/assets/307865fb-af35-4cbe-81f2-0beaf6eeddf3" />
 
 
 
