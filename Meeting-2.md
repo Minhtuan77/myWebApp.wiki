@@ -9,6 +9,7 @@ Mã phải chạy mà không có lỗi cú pháp trong trình thông dịch PHP.
 
 Code:
 
+
 $duong = "Duong";
         echo $duong . "<br>";
 
@@ -107,7 +108,7 @@ Hàm có thể được tái sử dụng nhiều lần trong cùng chương trì
 Code : 
 
 
-class Test extends Controller
+ class Test extends Controller
 
 {
     public function index()
@@ -147,7 +148,9 @@ class Test extends Controller
     }
 }
 
+
 class Calculator {
+
     public function add($a, $b) {
         return $a + $b;
     }
