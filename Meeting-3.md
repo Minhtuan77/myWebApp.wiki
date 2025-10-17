@@ -28,7 +28,9 @@ Code + demo :
 
 Ví dụ roomcontroller: 
 
-<pre> ```php  <?php
+<pre> ```php  
+
+<?php
 
 namespace App\Http\Controllers;
 
@@ -133,6 +135,7 @@ class RoomController extends Controller
         return view('rooms.show', compact('room'));
     }
 }
+
  ``` </pre>
 
 
