@@ -152,7 +152,7 @@ Trong Laravel, Views thường nằm trong thư mục resources/views.
 
 Code + demo : 
 
-`
+
 @extends('layout')
 
 @section('content')
@@ -237,6 +237,6 @@ Code + demo :
         </div>
     </div>
 </div>
-@endsection`
+@endsection
 
 
