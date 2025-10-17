@@ -29,9 +29,7 @@ Code +demo :
 Code + demo :
 
 Ví dụ roomcontroller: 
-`
-
-<?php
+`<?php
 
 namespace App\Http\Controllers;
 
