@@ -21,6 +21,7 @@ Code +demo :
 
 
 **User story 6: Controller**
+
 -Controller là lớp (class) dùng để xử lý yêu cầu (request) từ người dùng.
 
 -Trong Laravel: Controller thường đặt trong thư mục app/Http/Controllers
@@ -138,7 +139,7 @@ class RoomController extends Controller
 
 
 
-User Story 7: View
+**User Story 7: View**
 
 Mô tả : 
 
