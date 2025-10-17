@@ -175,7 +175,7 @@ class RegisteredUserController extends Controller
 ```
 
 
-View kế thừa layout – ví dụ rooms/index.blade.php
+3.View kế thừa layout – ví dụ rooms/index.blade.php
 
 
 ```html
