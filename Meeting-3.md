@@ -9,61 +9,14 @@ Trong PHP thuần: bạn có thể kiểm tra $_SERVER['REQUEST_URI'] và xử l
 Trong Laravel (PHP framework): có sẵn hệ thống định tuyến mạnh mẽ để map URL → Controller/Closure.
 
 
-Code : 
-
-
-<?php
-
-use App\Http\Controllers\ProfileController;
-
-use App\Http\Controllers\BookingController;
-
-use App\Http\Controllers\RoomController;
-
-use App\Http\Controllers\LoginController;
-
-use Illuminate\Support\Facades\Route;
-
-use App\Http\Controllers\CustomerController;
-
-Route::get('/', function () {
-
-    return view('welcome');
-
-});
-
-
-Route::get('/dashboard', function () {
-
-    return view('layout'); 
-
-})->middleware(['auth', 'verified'])->name('dashboard');
-
-
-Route::middleware('auth')->group(function () {
-
-    Route::get('/profile', [ProfileController::class, 'edit'])->name('profile.edit');
-
-    Route::patch('/profile', [ProfileController::class, 'update'])->name('profile.update');
-
-    Route::delete('/profile', [ProfileController::class, 'destroy'])->name('profile.destroy');
-
-});
-
-
-Route::resource('rooms', RoomController::class);
-
-Route::resource('bookings', BookingController::class);
-
-Route::resource('customers', CustomerController::class);
+Code +demo : 
 
 
 
+<img width="509" height="433" alt="anh4" src="https://github.com/user-attachments/assets/6efdee89-e3a5-4a16-89fc-4bba90803733" />
 
-Route::post('/logout', [LoginController::class, 'logout'])->name('logout');
 
 
-require __DIR__.'/auth.php';
 
 
 
