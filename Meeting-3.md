@@ -11,7 +11,11 @@ Trong Laravel (PHP framework): có sẵn hệ thống định tuyến mạnh m�
 
 Code : 
 
-[<?php
+route/web.php
+
+
+
+<?php
 
 use App\Http\Controllers\ProfileController;
 use App\Http\Controllers\BookingController;
@@ -48,4 +52,9 @@ Route::post('/logout', [LoginController::class, 'logout'])->name('logout');
 
 
 require __DIR__.'/auth.php';
-](url)
+
+
+
+
+
+
