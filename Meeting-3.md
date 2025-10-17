@@ -11,9 +11,6 @@ Trong Laravel (PHP framework): có sẵn hệ thống định tuyến mạnh m�
 
 Code : 
 
-route/web.php
-
-
 
 <?php
 
