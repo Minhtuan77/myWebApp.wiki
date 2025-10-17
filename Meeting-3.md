@@ -148,7 +148,7 @@ Trong Laravel, Views thường nằm trong thư mục resources/views.
 
 Code + demo : 
 
-
+```php
 @extends('layout')
 
 @section('content')
@@ -170,7 +170,6 @@ Code + demo :
             {{ session('success') }}
         </div>
     @endif
-
 
     <!-- Thanh tìm kiếm và nút thêm khách hàng -->
     <form action="{{ route('customers.index') }}" method="GET">
@@ -234,5 +233,5 @@ Code + demo :
     </div>
 </div>
 @endsection
-
+```
 
