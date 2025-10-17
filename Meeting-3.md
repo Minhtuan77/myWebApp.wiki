@@ -30,7 +30,7 @@ Code + demo :
 
 Ví dụ roomcontroller: 
 
-<pre> ```php  
+<pre> ```
 
 <?php
 
