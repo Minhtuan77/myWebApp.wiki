@@ -30,7 +30,7 @@ Code + demo :
 
 Ví dụ roomcontroller: 
 
-<pre> ```php<?php
+<?php
 
  namespace App\Http\Controllers;
 
@@ -87,7 +87,7 @@ Ví dụ roomcontroller:
     }
 
 }
- ``` </pre>
+
 
 
 <img width="473" height="397" alt="anh5" src="https://github.com/user-attachments/assets/307865fb-af35-4cbe-81f2-0beaf6eeddf3" />
