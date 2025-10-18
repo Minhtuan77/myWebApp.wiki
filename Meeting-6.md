@@ -12,7 +12,7 @@ Integration: Tích hợp dễ dàng với Laravel qua PDO.
 
 **Quy trình kết nối chi tiết:**
 
-Tạo instance MySQL trên Aiven:
+**1.Tạo instance MySQL trên Aiven:**
 
 Đăng nhập Aiven console (https://console.aiven.io/).
 
@@ -26,7 +26,7 @@ Chọn region gần nhất (ví dụ: eu-west-1 cho Europe).
 
 Click "Create service". Aiven sẽ provision trong vài phút.
 
-Lấy thông tin kết nối:
+**2.Lấy thông tin kết nối:**
 
 Sau khi tạo, vào tab "Overview" của service.
 
@@ -44,7 +44,7 @@ Password: Sao chép từ "Service password" (hoặc tạo mới).
 
 Database name: Ví dụ defaultdb hoặc custom.
 
-**Cập nhật file .env:**
+**3.Cập nhật file .env:**
 
 Trong dự án, tạo hoặc chỉnh sửa .env (cho local) hoặc .env.production (cho Railway).
 
@@ -53,7 +53,7 @@ Thêm cấu hình:
 <img width="526" height="98" alt="anh10" src="https://github.com/user-attachments/assets/14bc0983-8245-4561-846f-d92cdcdc9030" />
 
 
-Trong terminal, chạy:
+**4.Trong terminal, chạy:**
 
 php artisan migrate
 
@@ -61,7 +61,7 @@ Laravel sẽ kết nối Aiven qua PDO, tạo các bảng từ file migration (U
 
 Nếu có lỗi SSL, Aiven hỗ trợ tự động; thêm DB_SSL_MODE=require nếu cần.
 
-Kiểm tra kết nối:
+**5.Kiểm tra kết nối:**
 
 Chạy php artisan tinker và test query:
 
