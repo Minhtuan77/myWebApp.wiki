@@ -17,3 +17,8 @@ Nó quản lý logic xử lý dữ liệu và trả về JSON response thay vì 
 
 
 + Demo : 
+
+BookingApiController.php
+
+
+
